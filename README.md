@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Calculadora de Desconto
 
 ##  Descrição
@@ -15,3 +16,4 @@ Executar:
 
 ```bash
 python -m pytest
+=======
