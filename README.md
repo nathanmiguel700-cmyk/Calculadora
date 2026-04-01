@@ -17,3 +17,9 @@ Executar:
 ```bash
 python -m pytest
 =======
+
+## Resultado dos Testes
+
+<p align="center">
+  <img src="Teste_print.png" width="600">
+</p>
